@@ -36,9 +36,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: >
-          gh release create "v${{ github.run_number }}"
+          gh release create "build-${{ github.run_id }}"
           app/build/outputs/apk/debug/app-debug.apk
           --repo "${{ github.repository }}"
           --target "${{ github.sha }}"
-          --title "Sleep Reply build ${{ github.run_number }}"
+          --title "Sleep Reply build ${{ github.run_number }} (Gemini)"
           --notes "Debug-signed APK. Enter your own Gemini API key in the app."
