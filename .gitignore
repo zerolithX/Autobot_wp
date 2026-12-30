@@ -1,9 +1,12 @@
-node_modules/
+.gradle/
+build/
+app/build/
+local.properties
+*.keystore
+*.jks
 .env
 .env.*
 !.env.example
-__pycache__/
-*.pyc
+.idea/
+*.iml
 .DS_Store
-dist/
-build/

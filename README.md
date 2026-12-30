@@ -8,19 +8,17 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](#)
-[![AI](https://img.shields.io/badge/AI-OpenRouter-blueviolet.svg)](https://openrouter.ai/)
+[![AI](https://img.shields.io/badge/AI-Google%20Gemini-blueviolet.svg)](https://ai.google.dev/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%7C%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%7C%20Banglish-orange.svg)](#features)
 
 </div>
 
-> ⚠️ **Project status:** This repository currently contains the project
-> documentation and design. The Android source code is **not in this
-> repository yet** — it will be published here soon. Everything below
-> describes the app as designed/built locally; there is nothing to
-> clone-and-build from this repo until the source lands.
+> ✅ **Project status:** Android source code is in this repository.
+> Download the APK from [Releases](../../releases), then enter your own
+> Gemini API key in the app. No API key is included in the code.
 
 Sleep Reply automatically handles incoming messages while you are sleeping,
-unavailable, or busy. It can use [OpenRouter](https://openrouter.ai/) to
+unavailable, or busy. It can use [Google Gemini](https://ai.google.dev/) to
 generate short, context-aware responses that match the language and tone of
 the incoming message — **English, বাংলা, and Banglish**.
 
@@ -42,13 +40,13 @@ while you're unavailable and leave personal matters for you.
 
 | Feature | Description |
 |---|---|
-| 🤖 **AI-powered replies** | Contextual replies via OpenRouter instead of one fixed message |
+| 🤖 **AI-powered replies** | Contextual replies via Gemini instead of one fixed message |
 | 🌙 **Sleep schedule** | Auto-reply only inside a time window you set (e.g. `23:00`–`07:00`) |
 | 🔀 **Two reply modes** | **Custom Message** (same predefined text) or **AI Reply** (model-generated) |
 | 🗣️ **Multilingual** | Matches English, বাংলা, Banglish, mixed Bangla-English, casual or formal |
 | 🎛️ **Custom AI instructions** | Control length, tone, language matching, when to answer vs. defer, personal-info safeguards |
 | 🧪 **Reply testing** | Built-in test to verify model + instructions before going live |
-| 🔌 **Model selection** | Swap OpenRouter models without changing app behaviour |
+| 🔌 **Model selection** | Swap Gemini models without changing app behaviour |
 
 ### Example
 
@@ -71,7 +69,7 @@ Inside schedule? ─────No──▶ Ignore
       ▼
 Reply mode ──▶ Custom message ──────────────┐
       │                                      ▼
-      └──▶ AI reply ──▶ OpenRouter ──▶ Send reply
+      └──▶ AI reply ──▶ Gemini ──▶ Send reply
 ```
 
 ## AI behaviour principles
@@ -101,30 +99,22 @@ Reply mode ──▶ Custom message ──────────────�
 
 In the app you configure:
 
-- **Reply mode** — `Custom message` or `AI reply (OpenRouter)`
-- **OpenRouter API key** — your own key, entered in the app
-- **Model** — any OpenRouter model ID, e.g. `qwen/qwen3.8-27b:free`
+- **Reply mode** — `Custom message` or `AI reply (Gemini)`
+- **Gemini API key** — your own key, entered in the app
+- **Model** — a Gemini model ID, default `gemini-2.5-flash`
 - **AI instructions** — how the assistant should behave
 - **Schedule** — start and end times for automatic replies
 
-### OpenRouter notes
+### Gemini notes
 
-Sleep Reply uses OpenRouter as a common gateway to many models. Example
-free model IDs (verify current availability on OpenRouter — IDs, pricing,
-and rate limits change):
-
-```text
-qwen/qwen3.8-27b:free
-inclusionai/ling-3.0-flash-vl:free
-google/gemma-4-31b-it:free
-```
-
-Free does not mean unlimited — free endpoints can be rate-limited or
-temporarily unavailable.
+Get a free key from [Google AI Studio](https://aistudio.google.com/apikey),
+paste it in the app, and keep the default model `gemini-2.5-flash` unless
+you want another Gemini model. The key is stored only on your phone.
+Free-tier quota and rate limits apply.
 
 ## Security
 
-Your OpenRouter API key is sensitive. **Never:**
+Your Gemini API key is sensitive. **Never:**
 
 - Commit an API key to GitHub
 - Put a personal key in source-controlled configuration
@@ -137,10 +127,9 @@ to clients.
 
 ## Privacy
 
-When AI replies are enabled, message content is sent to the selected AI
-provider. Before using Sleep Reply with private conversations, understand
-which messages are processed, which provider receives them, and that
-provider's data-retention and privacy policies. Don't send sensitive
+When AI replies are enabled, message content is sent to Google Gemini.
+Before using Sleep Reply with private conversations, understand which
+messages are processed and Google's data-retention and privacy policies. Don't send sensitive
 information to an AI model unless you're comfortable with those policies.
 
 ## Limitations
@@ -162,7 +151,7 @@ the model should answer the simple ones and defer the personal ones.
 
 ## Roadmap
 
-- [ ] Publish Android source code in this repository
+- [x] Publish Android source code in this repository
 - [ ] Multiple AI-provider fallback
 - [ ] Automatic model fallback when a provider is unavailable
 - [ ] Per-contact rules
@@ -175,16 +164,15 @@ the model should answer the simple ones and defer the personal ones.
 
 ## Development
 
-> Source code coming soon — see [Project status](#-sleep-reply) above.
-> Once published:
-
 ```bash
 git clone https://github.com/zerolithX/Autobot_wp.git
 cd Autobot_wp
 ```
 
-Then open the project in Android Studio, let Gradle sync, build, install on
-a device, and configure your OpenRouter key and model in the app.
+Open the project in Android Studio, let Gradle sync, build, install on a
+device, allow notification access, and configure your Gemini key and model
+in the app. GitHub Actions also builds a debug APK on every push to
+`main` and publishes it to Releases.
 
 ## Contributing
 
