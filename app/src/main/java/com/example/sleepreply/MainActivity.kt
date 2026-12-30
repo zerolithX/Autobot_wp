@@ -103,9 +103,9 @@ class MainActivity : Activity() {
         aiBox.orientation = LinearLayout.VERTICAL
         aiBox.visibility = if (aiOn) View.VISIBLE else View.GONE
 
-        aiBox.addView(label("Gemini API key"))
+        aiBox.addView(label("Gemini API key (Google AI Studio)"))
         val keyInput = EditText(this)
-        keyInput.hint = "Paste your Gemini key (from Google AI Studio)"
+        keyInput.hint = "Paste key from aistudio.google.com/apikey"
         keyInput.inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
         keyInput.setText(prefs.getString(Prefs.API_KEY, "") ?: "")
         aiBox.addView(keyInput)
