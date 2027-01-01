@@ -13,6 +13,18 @@
 
 </div>
 
+<div align="center">
+
+<img src="docs/screenshots/promo-1-home.png" width="180" alt="Home">
+<img src="docs/screenshots/promo-2-schedule.png" width="180" alt="Schedule">
+<img src="docs/screenshots/promo-3-ai.png" width="180" alt="Gemini AI">
+<img src="docs/screenshots/promo-4-custom.png" width="180" alt="Custom message">
+<img src="docs/screenshots/promo-5-privacy.png" width="180" alt="Privacy">
+
+**[⬇ Download page](https://zerolithx.github.io/Autobot_wp/)** · [Download APK](https://github.com/zerolithX/Autobot_wp/releases/download/build-52774013778/app-debug.apk)
+
+</div>
+
 > ✅ **Project status:** Android source code is in this repository.
 > Download the APK from [Releases](../../releases), then enter your own
 > Gemini API key in the app. No API key is included in the code.

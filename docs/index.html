@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleep Reply — WhatsApp & Messenger Auto-Reply while you sleep</title>
+<meta name="description" content="Sleep Reply auto-replies to WhatsApp and Messenger while you sleep. Custom message or Gemini AI reply in English, বাংলা and Banglish. Free Android app, your own Gemini key.">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17131f">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#fff;--card:#f4f1ff;--card2:#ece7fb;--tx:#1d1930;--mut:#5c5578;--acc:#7c5cf0;--grn:#1db954;--line:#e2dcf5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17131f;--card:#221c31;--card2:#2a2340;--tx:#f4f1ff;--mut:#b8b0d4;--acc:#ffd166;--line:#3a3355}}
+:root[data-theme=dark]{--bg:#17131f;--card:#221c31;--card2:#2a2340;--tx:#f4f1ff;--mut:#b8b0d4;--acc:#ffd166;--line:#3a3355}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--tx)}
+a{color:var(--acc)}.wrap{max-width:1020px;margin:auto;padding:20px 16px 80px}
+#toggle{position:fixed;top:14px;right:14px;z-index:9;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:17px;cursor:pointer}
+.hero{display:flex;gap:22px;align-items:center;padding:30px 0 6px;flex-wrap:wrap}
+.hero img{width:118px;height:118px;border-radius:28px;box-shadow:0 14px 44px #0004}
+h1{font-size:42px;margin:0;letter-spacing:-.5px}.dev{color:var(--acc);font-weight:700;margin:4px 0}
+.tag{color:var(--mut);margin:4px 0;max-width:580px;line-height:1.55}
+.stats{display:flex;margin:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;flex-wrap:wrap}
+.stat{flex:1;min-width:112px;text-align:center}.stat b{font-size:21px;display:block}.stat span{color:var(--mut);font-size:12px}
+.btn{display:inline-block;background:var(--grn);color:#062b16;font-weight:800;font-size:18px;padding:16px 34px;border-radius:999px;text-decoration:none}
+.btn2{display:inline-block;background:var(--card2);color:var(--tx);font-weight:700;padding:16px 26px;border-radius:999px;border:1px solid var(--line);font-size:16px;text-decoration:none}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0 6px}
+.note{color:var(--mut);font-size:13px;line-height:1.65}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:18px 2px 10px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;scroll-snap-align:start;flex:0 0 auto;text-align:center}
+.shots img{height:520px;border-radius:24px;border:1px solid var(--line);display:block}
+.shots figcaption{color:var(--mut);font-size:13px;margin-top:9px}
+h2{margin:36px 0 12px;font-size:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;line-height:1.55}
+.card b{font-size:17px}.card p{color:var(--mut);margin:6px 0 0;font-size:14px}
+ol{line-height:1.9;color:var(--mut)}ol b{color:var(--tx)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+td,th{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}th{color:var(--mut)}
+footer{color:var(--mut);font-size:13px;line-height:1.7;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){.hero{flex-wrap:nowrap;gap:14px;padding-top:16px}.hero img{width:76px;height:76px;border-radius:20px}h1{font-size:30px}.tag{font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 4px}.stat{min-width:0}.stat b{font-size:18px}
+.btnrow{flex-direction:column;align-items:stretch}.btn,.btn2{text-align:center}
+.shots{margin:0 -16px;padding:14px 16px 10px}.shots img{height:auto;width:76vw;aspect-ratio:9/16}
+.grid{grid-template-columns:1fr}table{display:block;overflow-x:auto}}
+</style></head><body>
+<button id="toggle" aria-label="Toggle theme">🌙</button>
+<div class="wrap">
+<div class="hero"><img src="icon.png" alt="Sleep Reply icon"><div>
+<h1>Sleep Reply</h1><p class="dev">by zerolithX</p>
+<p class="tag">ঘুমাও নিশ্চিন্তে, রিপ্লাই যাবে নিজে — auto-replies to WhatsApp &amp; Messenger while you sleep. Custom message, or Gemini AI replies in English, বাংলা &amp; Banglish.</p>
+</div></div>
+<div class="stats">
+<div class="stat"><b>2</b><span>WhatsApp + Messenger</span></div>
+<div class="stat"><b>Gemini</b><span>AI replies</span></div>
+<div class="stat"><b>3</b><span>Languages</span></div>
+<div class="stat"><b>23–07</b><span>Sleep window</span></div>
+<div class="stat"><b>2.3 MB</b><span>APK size</span></div>
+<div class="stat"><b>Free</b><span>Open source</span></div>
+</div>
+<div class="btnrow">
+<a class="btn" href="https://github.com/zerolithX/Autobot_wp/releases/download/build-52774013778/app-debug.apk">⬇ Download APK</a>
+<a class="btn2" href="https://github.com/zerolithX/Autobot_wp">Source code</a>
+</div>
+<p class="note">Android 9.0+ • Debug-signed APK (not on Play Store) — allow “Install unknown apps” for your browser/file manager, then install. AI mode needs your own free Gemini API key from <a href="https://aistudio.google.com/apikey">Google AI Studio</a> — pasted in the app, stored only on your phone.</p>
+
+<h2>Screenshots</h2>
+<div class="shots">
+<figure><img src="screenshots/promo-1-home.png" alt="Home"><figcaption>Home — ঘুমাও নিশ্চিন্তে</figcaption></figure>
+<figure><img src="screenshots/promo-2-schedule.png" alt="Schedule"><figcaption>Schedule — শুধু ঘুমের সময়েই</figcaption></figure>
+<figure><img src="screenshots/promo-3-ai.png" alt="Gemini AI"><figcaption>Gemini AI — বাংলা, English, Banglish</figcaption></figure>
+<figure><img src="screenshots/promo-4-custom.png" alt="Custom message"><figcaption>Custom — নিজের মতো মেসেজ</figcaption></figure>
+<figure><img src="screenshots/promo-5-privacy.png" alt="Privacy"><figcaption>Privacy — key শুধু তোমার ফোনে</figcaption></figure>
+</div>
+
+<h2>Features</h2>
+<div class="grid">
+<div class="card"><b>🤖 Gemini AI replies</b><p>Contextual 1–2 sentence replies instead of one fixed message for everyone.</p></div>
+<div class="card"><b>🌙 Sleep schedule</b><p>Auto-reply only inside your window, e.g. 23:00–07:00. Outside it, messages are ignored.</p></div>
+<div class="card"><b>🔀 Two reply modes</b><p>Custom Message (your predefined text) or AI Reply (Gemini-generated).</p></div>
+<div class="card"><b>🗣️ Multilingual</b><p>Matches English, বাংলা, Banglish, mixed Bangla-English, casual or formal tone.</p></div>
+<div class="card"><b>🎛️ Custom AI instructions</b><p>Control length, tone, language matching, and when to answer vs. defer to you.</p></div>
+<div class="card"><b>🧪 Test before live</b><p>Built-in “Test AI reply” verifies your key, model and instructions first.</p></div>
+<div class="card"><b>🔑 Your own key</b><p>Free key from Google AI Studio, default model gemini-2.5-flash. No key in the code, key stored only on your phone.</p></div>
+<div class="card"><b>💬 WhatsApp + Messenger</b><p>Replies via notification access to direct messages — not group chats.</p></div>
+<div class="card"><b>🛡️ Knows when to defer</b><p>Personal decisions? It says you're unavailable instead of inventing an answer.</p></div>
+</div>
+
+<h2>How it works</h2>
+<ol>
+<li><b>Install</b> the APK and open Sleep Reply.</li>
+<li><b>Allow notification access</b> — tap “Open notification access settings” and allow Sleep Reply.</li>
+<li><b>Set your sleep window</b> — start/end times, e.g. 23:00–07:00.</li>
+<li><b>Pick a mode</b> — Custom message, or AI reply with your Gemini key from <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>.</li>
+<li><b>Test, save, sleep.</b> Incoming WhatsApp/Messenger messages get a reply; personal matters wait for you.</li>
+</ol>
+
+<h2>Example replies</h2>
+<table>
+<tr><th>Incoming</th><th>Reply</th></tr>
+<tr><td>Are you awake?</td><td>I'm sleeping right now 😴 I'll reply when I'm up.</td></tr>
+<tr><td>Bhai ghumaccho naki?</td><td>Haan bhai, ghumacchi 😴 uthle reply dibo.</td></tr>
+<tr><td>ভাই তুমি কোথায়? একটু কথা ছিল।</td><td>ঘুমাচ্ছি ভাই 😴 উঠলে কথা বলব।</td></tr>
+<tr><td>Bhai kalke meeting ase, tumi ashba?</td><td>Ghumacchi ekhon 😴 uthle confirm kore dibo.</td></tr>
+</table>
+
+<footer>Sleep Reply is open source (MIT) — <a href="https://github.com/zerolithX/Autobot_wp">github.com/zerolithX/Autobot_wp</a>. In AI mode the incoming message text is sent to Google Gemini to write the reply; free-tier quota and rate limits apply. Keep your phone on for replies to send. Not affiliated with WhatsApp, Messenger or Google.</footer>
+</div>
+<script>
+var b=document.getElementById('toggle');
+function cur(){return document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function paint(){b.textContent=cur()==='dark'?'☀️':'🌙'}paint();
+b.onclick=function(){var n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}paint()};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
+</script></body></html>
